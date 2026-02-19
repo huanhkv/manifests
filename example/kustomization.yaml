@@ -67,12 +67,9 @@ resources:
 - ../common/kubeflow-roles/base
 # Kubeflow Istio Resources
 - ../common/istio/kubeflow-istio-resources/base
-
-# TODO
-# # Kubeflow Pipelines (SeaweedFS as default S3 storage)
-# - ../applications/pipeline/upstream/env/cert-manager/platform-agnostic-multi-user  # Pipeline definitions stored in the database
-# # - ../applications/pipeline/upstream/env/cert-manager/platform-agnostic-multi-user-k8s-native # Pipeline Definitions Stored as Kubernetes Resources
-
+# Kubeflow Pipelines (SeaweedFS as default S3 storage)
+- ../applications/pipeline/upstream/env/cert-manager/platform-agnostic-multi-user  # Pipeline definitions stored in the database
+# - ../applications/pipeline/upstream/env/cert-manager/platform-agnostic-multi-user-k8s-native # Pipeline Definitions Stored as Kubernetes Resources
 # Katib
 - ../applications/katib/upstream/installs/katib-with-kubeflow
 # Central Dashboard
@@ -101,8 +98,6 @@ resources:
 # - ../applications/trainer/overlays
 # # User namespace
 # - ../common/user-namespace/base
-
-# TODO
 # # KServe
 # - ../applications/kserve/kserve
 # - ../applications/kserve/models-web-app/overlays/kubeflow
